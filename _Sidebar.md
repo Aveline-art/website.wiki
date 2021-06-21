@@ -2,7 +2,7 @@
 
 ## Onboarding
 <details>
-<summary>Expand or close</summary>
+<summary>View/Collapse</summary>
 
 + [Introduction to the Project](Introduction-to-the-Project)
 + [Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)
