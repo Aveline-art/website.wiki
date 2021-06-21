@@ -1,6 +1,6 @@
 # [Home](Home)
 
-## Onboarding
+# Onboarding
 <details>
 <summary>View/Collapse</summary>
 
