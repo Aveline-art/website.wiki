@@ -4,6 +4,7 @@
 
 <details>
 <summary><strong>Onboarding</strong></summary>
+<br></br>
 
 + [Introduction to the Project](Introduction-to-the-Project)
 + [Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)
@@ -13,18 +14,22 @@
 + [On Github Security Updates](Github-security-updates)
 
 </details>
+<br></br>
 
 <details>
 <summary><strong>Site Architecture</strong></summary>
+<br></br>
 
 + [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 + [Standardized Components](Standardized-Components)
 + [Project File Layout Guide](Guide-to-the-Project-Layout-File)
 
 </details>
+<br></br>
 
 <details>
 <summary><strong>How To:</strong></summary>
+<br></br>
 
 + [Contribute to the website repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
@@ -37,18 +42,22 @@
 + [Use Git GUI in vscode](How-to-Use-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code)
 
 </details>
+<br></br>
 
 <details>
 <summary><strong>File Templates</strong></summary>
+<br></br>
 
 + [Communities.md file template](communities.md-file-template)
 + [Credit.yml file template](credit.yml-file-template)
 + [Project.md file template](project.md-file-template)
 
 </details>
+<br></br>
 
 <details>
 <summary><strong>Roles</strong></summary>
+<br></br>
 
 + [Copywriter](Copywriter)
 + [Data Scientist](Data-Scientist)
@@ -58,17 +67,21 @@
 + [Other Volunteers](Other-Volunteer)
 
 </details>
+<br></br>
 
 <details>
 <summary><strong>Tools and Resources</strong></summary>
+<br></br>
 
 + [Resource List](Resources)
 + [WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)
 
 </details>
+<br></br>
 
 <details>
 <summary><strong>Marketing and Analytics</strong></summary>
+<br></br>
 
 + [FullStory Overview](A-Quick-Overview-of-FullStory)
 + [Analytics Tools](Analytics-tools)
