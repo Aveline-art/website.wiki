@@ -2,9 +2,8 @@
 
 **Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
 
-## Onboarding
 <details>
-<summary></summary>
+<summary><strong>Onboarding</strong></summary>
 
 + [Introduction to the Project](Introduction-to-the-Project)
 + [Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)
@@ -15,10 +14,8 @@
 
 </details>
 
-## Site Architecture
-
 <details>
-<summary></summary>
+<summary><strong>Site Architecture</strong></summary>
 
 + [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 + [Standardized Components](Standardized-Components)
@@ -26,9 +23,8 @@
 
 </details>
 
-## How To:
-
 <details>
+<summary><strong>How To:</strong></summary>
 
 + [Contribute to the website repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
@@ -42,10 +38,8 @@
 
 </details>
 
-## File Templates
-
 <details>
-<summary></summary>
+<summary><strong>File Templates</strong></summary>
 
 + [Communities.md file template](communities.md-file-template)
 + [Credit.yml file template](credit.yml-file-template)
@@ -53,10 +47,8 @@
 
 </details>
 
-## Roles
-
 <details>
-<summary></summary>
+<summary><strong>Roles</strong></summary>
 
 + [Copywriter](Copywriter)
 + [Data Scientist](Data-Scientist)
@@ -67,20 +59,16 @@
 
 </details>
 
-## Tools and Resources
-
 <details>
-<summary></summary>
+<summary><strong>Tools and Resources</strong></summary>
 
 + [Resource List](Resources)
 + [WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)
 
 </details>
 
-## Marketing and Analytics
-
 <details>
-<summary></summary>
+<summary><strong>Marketing and Analytics</strong></summary>
 
 + [FullStory Overview](A-Quick-Overview-of-FullStory)
 + [Analytics Tools](Analytics-tools)
