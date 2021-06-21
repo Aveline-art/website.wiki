@@ -3,7 +3,7 @@
 **Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
 
 <details>
-<summary><strong>Onboarding</strong></summary>
+<summary><strong><i>Onboarding</i></strong></summary>
 <br></br>
 
 + [Introduction to the Project](Introduction-to-the-Project)
