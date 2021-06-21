@@ -2,9 +2,9 @@
 
 **Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
 
+## Onboarding
 <details>
-<summary><strong><i>Onboarding</i></strong></summary>
-<br></br>
+<summary>Expand or close</summary>
 
 + [Introduction to the Project](Introduction-to-the-Project)
 + [Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)
@@ -14,22 +14,22 @@
 + [On Github Security Updates](Github-security-updates)
 
 </details>
-<br></br>
+
+## Site Architecture
 
 <details>
-<summary><strong>Site Architecture</strong></summary>
-<br></br>
+<summary></summary>
 
 + [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
 + [Standardized Components](Standardized-Components)
 + [Project File Layout Guide](Guide-to-the-Project-Layout-File)
 
 </details>
-<br></br>
+
+## How To:
 
 <details>
-<summary><strong>How To:</strong></summary>
-<br></br>
+<summary></summary>
 
 + [Contribute to the website repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
@@ -42,22 +42,22 @@
 + [Use Git GUI in vscode](How-to-Use-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code)
 
 </details>
-<br></br>
+
+## File Templates
 
 <details>
-<summary><strong>File Templates</strong></summary>
-<br></br>
+<summary></summary>
 
 + [Communities.md file template](communities.md-file-template)
 + [Credit.yml file template](credit.yml-file-template)
 + [Project.md file template](project.md-file-template)
 
 </details>
-<br></br>
+
+## Roles
 
 <details>
-<summary><strong>Roles</strong></summary>
-<br></br>
+<summary></summary>
 
 + [Copywriter](Copywriter)
 + [Data Scientist](Data-Scientist)
@@ -67,21 +67,21 @@
 + [Other Volunteers](Other-Volunteer)
 
 </details>
-<br></br>
+
+## Tools and Resources
 
 <details>
-<summary><strong>Tools and Resources</strong></summary>
-<br></br>
+<summary></summary>
 
 + [Resource List](Resources)
 + [WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)
 
 </details>
-<br></br>
+
+## Marketing and Analytics
 
 <details>
-<summary><strong>Marketing and Analytics</strong></summary>
-<br></br>
+<summary></summary>
 
 + [FullStory Overview](A-Quick-Overview-of-FullStory)
 + [Analytics Tools](Analytics-tools)
