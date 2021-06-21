@@ -29,7 +29,6 @@
 ## How To:
 
 <details>
-<summary></summary>
 
 + [Contribute to the website repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
 + [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
