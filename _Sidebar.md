@@ -1,89 +1,106 @@
-# [Home](Home)
+[Home](Home)
 
-# Onboarding
+**Click the arrow below each category to view links** (or view original alphabetical list by clicking "Pages" above) :
+
+## Onboarding
 <details>
-<summary>View/Collapse</summary>
+<summary>Onboarding Links</summary>
 
-+ [Introduction to the Project](Introduction-to-the-Project)
-+ [Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)
-+ [Being Part of the HfLA Team](Being-a-Part-of-the-Hack-For-LA-Team)
-+ [Contributing to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
-+ [Project Terminology](Project-Terminology)
-+ [On Github Security Updates](Github-security-updates)
+<br>
+
++ **[Joining the HfLA Team](Joining-the-HackforLA.org-Website-Team)**
++ **[Introduction to the Project](Introduction-to-the-Project)**
++ **[Being Part of the HfLA Dev Team](Being-a-Part-of-the-Hack-For-LA-Team)**
++ **[Contributing to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)**
++ **[Project Terminology](Project-Terminology)**
++ **[On Github Security Updates](Github-security-updates)**
 
 </details>
 
 ## Site Architecture
 
 <details>
-<summary>View/Collapse</summary>
+<summary>Site Architecture Links</summary>
 
-+ [Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)
-+ [Standardized Components](Standardized-Components)
-+ [Project File Layout Guide](Guide-to-the-Project-Layout-File)
+<br>
+
++ **[Hack for LA Site Architecture](Hack-for-LA's-Site-Architecture)**
++ **[Standardized Components](Standardized-Components)**
++ **[Project File Layout Guide](Guide-to-the-Project-Layout-File)**
 
 </details>
 
 ## How To:
 
 <details>
-<summary>View/Collapse</summary>
+<summary>'How To' Article Links</summary>
 
-+ [Contribute to the website repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)
-+ [Work off a Feature Branch](How-to-work-off-of-a-feature-branch)
-+ [Create a New Website Page](How-to-create-a-page-on-the-HfLA-website)
-+ [Add Status Labels to Issues](How-to-add-status-labels-to-issues)
-+ [Remove Files from a Pull Request](Remove-files-from-your-Pull-Request)
-+ [Review Pull Requests](How-to-review-pull-requests)
-+ [Get a Repo ID for a New Project](How-to-get-repository-ID-for-a-new-project-card)
-+ [Add Local User Accounts to Docker on Win10](Add-local-user-accounts-to-the-docker-users-group-on-Windows-10)
-+ [Use Git GUI in vscode](How-to-Use-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code)
+<br>
+
++ **[Contribute to the Website Repository](https://github.com/hackforla/website/blob/gh-pages/CONTRIBUTING.md)**
++ **[Work off a Feature Branch](How-to-work-off-of-a-feature-branch)**
++ **[Create a New Website Page](How-to-create-a-page-on-the-HfLA-website)**
++ **[Add Status Labels to Issues](How-to-add-status-labels-to-issues)**
++ **[Remove Files from a Pull Request](Remove-files-from-your-Pull-Request)**
++ **[Review Pull Requests](How-to-review-pull-requests)**
++ **[Get a Repo ID for a New Project](How-to-get-repository-ID-for-a-new-project-card)**
++ **[Add Local User Accounts to Docker on Win10](Add-local-user-accounts-to-the-docker-users-group-on-Windows-10)**
++ **[Use Git GUI in VS Code](How-to-Use-Git-GUI-(Graphical-user-Interface)-in-Visual-Studios-Code)**
 
 </details>
 
 ## File Templates
 
 <details>
-<summary>View/Collapse</summary>
+<summary>File Template Links</summary>
 
-+ [Communities.md file template](communities.md-file-template)
-+ [Credit.yml file template](credit.yml-file-template)
-+ [Project.md file template](project.md-file-template)
+<br>
+
++ **[Communities.md file template](communities.md-file-template)**
++ **[Credit.yml file template](credit.yml-file-template)**
++ **[New webpage file template](How-to-create-a-page-on-the-HfLA-website)**
++ **[Project.md file template](project.md-file-template)**
 
 </details>
 
 ## Roles
 
 <details>
-<summary>View/Collapse</summary>
+<summary>Roles Links</summary>
 
-+ [Copywriter](Copywriter)
-+ [Data Scientist](Data-Scientist)
-+ [Product Manager/Owner](Product-Manager-and-Owner)
-+ [UI/UX Designer](UI-UX-Designer)
-+ [Web Developer](Web-Developer)
-+ [Other Volunteers](Other-Volunteer)
+<br>
+
++ **[Copywriter](Copywriter)**
++ **[Data Scientist](Data-Scientist)**
++ **[Product Manager/Owner](Product-Manager-and-Owner)**
++ **[UI/UX Designer](UI-UX-Designer)**
++ **[Web Developer](Web-Developer)**
++ **[Other Volunteers](Other-Volunteer)**
 
 </details>
 
 ## Tools and Resources
 
 <details>
-<summary>View/Collapse</summary>
+<summary>Tools and Resources Links</summary>
 
-+ [Resource List](Resources)
-+ [WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)
+<br>
+
++ **[Resource List](Resources)**
++ **[WCAG 2.0 Compliance Checkers](WCAG-2.0-Compliance)**
 
 </details>
 
 ## Marketing and Analytics
 
 <details>
-<summary>View/Collapse</summary>
+<summary>Marketing and Analytics Links</summary>
 
-+ [FullStory Overview](A-Quick-Overview-of-FullStory)
-+ [Analytics Tools](Analytics-tools)
-+ [Digital Marketing Overview](Digital-Marketing-Overview)
-+ [Success Metrics](Success-Metrics)
+<br>
+
++ **[FullStory Overview](A-Quick-Overview-of-FullStory)**
++ **[Analytics Tools](Analytics-tools)**
++ **[Digital Marketing Overview](Digital-Marketing-Overview)**
++ **[Success Metrics](Success-Metrics)**
 
 </details>
