@@ -1,19 +1,109 @@
-# Intro
+# Introduction
 
-Labels are the backbone of how we organize our massive project. We have plenty of labels, and not all of their uses are apparent to a typical GitHub user. Therefore, this guide is made to introduce you to labels, and how to use them effectively!
+Labels are the backbone of how we organize our massive project. These labels are marked on our issues and gives a small piece of information that quickly summarizes the content of the issue. We have plenty of labels, and not all of their uses are apparent to a typical GitHub user. Therefore, this guide is made to introduce you to labels, how to read them, and how to use them effectively!
 
-* For developers and designers
+The rest of this wiki will list all the labels we have at HackForLA along with all relevant information:
+
+* **Name**: `the name of a label`
+* **Description**: The official description of the label
+* **Default**: Whether or not the label is pre-made by GitHub for every repository
+* **Usage**: Notes on how this label is used at HackForLA.
+<p>&nbsp;</p>
+
+## Table of Contents
+* For developers designers, and researchers
   * Labels for new members
   * Labels for continuing members
   * Labels for team leads
 * For product managers
   * [WIP]
 
-# For developers and designers
+# For developers, designers, and researchers
 
 The following are labels that are important for developers and designers. This section is split into 3 parts, labels for new members, labels for continuing members, and labels for team leads. The labels for new members are labels that every member of the team must be aware of to contribute meaningfully to the team. The labels for continuing members are labels that are good to know as you ramp up your involvement with the team. And labels for team leads are those only useful for leads on the team.
 
 ## Labels for new members
+
+### The Role Series
+
+At HackForLA, we have many roles, from administrator to front end developer to user researchers. When looking for an issue to work on, besides always looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role someone needs to be to work on the issue. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have for developers, designers, and researchers.
+
+* **Name**: `role: back end/devOps`
+* **Description**: Tasks for back-end developers
+* **Default**: no
+* **Usage**: Denotes issues relating to our site architecture as well as support programs that are used outside of our website. Only take this issue if you are a developer.
+<p>&nbsp;</p>
+
+* **Name**: `role: design`
+* **Description**: 
+* **Default**: no
+* **Usage**: Denotes issues for designers, usually involving creating prototypes and mock-ups on our Figma. Only take this issue if you are a designer.
+<p>&nbsp;</p>
+
+* **Name**: `role: front end`
+* **Description**: Tasks for front end developers
+* **Default**: no
+* **Usage**: Denotes tasks that involves edits to our website's HTML, CSS, and JS code. Only take this issue if you are a developer.
+<p>&nbsp;</p>
+
+* **Name**: `role: user research`
+* **Description**: 
+* **Default**: no
+* **Usage**: Denotes issues for user researchers, usually involving gathering information from stakeholders. Only take this issue if you are a user researcher.
+<p>&nbsp;</p>
+
+* **Name**: `role: writing`
+* **Description**: Tasks for writers
+* **Default**: no
+* **Usage**: Denotes issues that involves any kind of documentation writing, such as this wiki! Anyone can be a writer!
+<p>&nbsp;</p>
+
+### The Size Series
+
+The size series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with a `good first issue` and `size: good second issue` as training before they have the freedom to take issues of a much higher size. The following lists the all of our size labels from smallest to largest.
+
+* **Name**: `good first issue`
+* **Description**: Good for newcomers
+* **Default**: yes
+* **Usage**: Issues that are reserved to our newest members. This should be your first official issue! Most issues of this size involves changing only one small line of code.
+<p>&nbsp;</p>
+
+
+* **Name**: `Size: Good second issue`
+* **Description**: 
+* **Default**: no
+* **Usage**: Issues that are reserved to our newest members after completion of a `good first issue`. This should be your first official issue! Most issues of this size involves changing a few lines of code.
+<p>&nbsp;</p>
+
+* **Name**: `Size: Small`
+* **Description**: Take this type of issues after the successful merge of your good second issue
+* **Default**: no
+* **Usage**: Our smallest general issue. This is only for small changes such as a bug fix, or a small feature.
+<p>&nbsp;</p>
+
+* **Name**: `Size: Medium`
+* **Description**: 
+* **Default**: no
+* **Usage**: Issues that are medium are usually those that involves about an hour or so of work, depending on experience. Issues here are straightforward but often involves multiple files.
+<p>&nbsp;</p>
+
+* **Name**: `Size: Large`
+* **Description**: 
+* **Default**: no
+* **Usage**: Very free-form issues are large. Large issues demands a high time commitment, as well as vague requirements. Large issues will test your creativity, perseverance, and ability to ask for help when needed.
+<p>&nbsp;</p>
+
+## Labels for continuing members
+
+### The Feature and P-Feature Series
+
+
+
+* **Name**: `size: missing`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
 
 
 * **Name**: `2 weeks inactive`
@@ -193,12 +283,6 @@ The following are labels that are important for developers and designers. This s
 * **Name**: `Fun: Third Issue`
 * **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
 * **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `good first issue`
-* **Description**: Good for newcomers
-* **Default**: yes
 * **Usage**: 
 <p>&nbsp;</p>
 
@@ -406,32 +490,8 @@ The following are labels that are important for developers and designers. This s
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `role: back end/devOps`
-* **Description**: Tasks for back-end developers
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: design`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: front end`
-* **Description**: Tasks for front end developers
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
 * **Name**: `role: hfla leadership`
 * **Description**: Any issue that the blocker is a resource controlled by HfLA leadership
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: infrastructure`
-* **Description**: Changes to site function
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
@@ -444,48 +504,6 @@ The following are labels that are important for developers and designers. This s
 
 * **Name**: `role: product`
 * **Description**: Product Management
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: user research`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: writing`
-* **Description**: Tasks for writers
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Size: Good second issue`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Size: Large`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Size: Medium`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `size: missing`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Size: Small`
-* **Description**: Take this type of issues after the sucessfull merge of your good second issue
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
