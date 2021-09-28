@@ -522,6 +522,8 @@ Missing labels are important chiefly if you are at the stage where you can creat
 
 ### Labels of Unknown Use or Origin
 
+[Return to top][#toc]
+
 * **Name**: `automation`
 * **Description**: for manulal github board maintenance actions that are going to be automated
 * **Default**: no
