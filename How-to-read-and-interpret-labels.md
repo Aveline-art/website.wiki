@@ -1,18 +1,18 @@
 <!-- Reference Links ToC -->
 
-[#intro]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#introduction
-  [#toc]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#table-of-contents
-[#new]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-new-members
-  [#role]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-role-series
-  [#size]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-size-series
-[#continuing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-continuing-members
-  [#feature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#feature-series
-  [#pfeature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#p-feature-series
-  [#update]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#to-update--and-the-status-series
-  [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#dependency
-  [#missing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#missing-series
-[#leads]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-team-leads
-  [#unknown]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-of-unknown-use-or-origin
+[#intro]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#introduction
+  [#toc]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#table-of-contents
+[#new]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-new-members
+  [#role]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#the-role-series
+  [#size]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#the-size-series
+[#continuing]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-continuing-members
+  [#feature]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#feature-series
+  [#pfeature]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#p-feature-series
+  [#update]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#to-update--and-the-status-series
+  [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#dependency
+  [#missing]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#missing-series
+[#leads]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-team-leads
+  [#unknown]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-of-unknown-use-or-origin
 
 
 <!-- Reference Links Other -->
