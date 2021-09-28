@@ -18,13 +18,9 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
 * For product managers
   * [WIP]
 
-# For developers, designers, and researchers
+# Labels for new members
 
-The following are labels that are important for developers and designers. This section is split into 3 parts, labels for new members, labels for continuing members, and labels for team leads. The labels for new members are labels that every member of the team must be aware of to contribute meaningfully to the team. The labels for continuing members are labels that are good to know as you ramp up your involvement with the team. And labels for team leads are those only useful for leads on the team.
-
-## Labels for new members
-
-### The `Role` Series
+## The `Role` Series
 
 At HackForLA, we have many roles, from administrator to front end developer to user researchers. When looking for an issue to work on, besides always looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role someone needs to be to work on the issue. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have for developers, designers, and researchers.
 
@@ -82,7 +78,7 @@ At HackForLA, we have many roles, from administrator to front end developer to u
 * **Usage**: 
 <p>&nbsp;</p>
 
-### The `Size` Series
+## The `Size` Series
 
 The size series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with a `good first issue` and `size: good second issue` as training before they have the freedom to take issues of a much higher size. The following lists the all of our size labels from smallest to largest.
 
@@ -116,11 +112,11 @@ The size series represents the overall time commitment and difficulty of an issu
 * **Usage**: Very free-form issues are large. Large issues demands a high time commitment, as well as vague requirements. Large issues will test your creativity, perseverance, and ability to ask for help when needed.
 <p>&nbsp;</p>
 
-## Labels for continuing members
+# Labels for continuing members
 
-### The Feature and P-Feature Series
+## The Feature and P-Feature Series
 
-#### `Feature` Series
+### `Feature` Series
 
 * **Name**: `Feature: Accessibility`
 * **Description**: Issues that would broaden website accessibility
@@ -212,7 +208,7 @@ The size series represents the overall time commitment and difficulty of an issu
 * **Usage**: 
 <p>&nbsp;</p>
 
-#### `P-Feature` Series
+### `P-Feature` Series
 
 * **Name**: `P-Feature: 404 page`
 * **Description**: https://www.hackforla.org/404
@@ -365,9 +361,9 @@ The size series represents the overall time commitment and difficulty of an issu
 <p>&nbsp;</p>
 
 
-### Other Labels for Continuing Members
+## Other Labels for Continuing Members
 
-#### `To Update !` and the `Status` Series
+### `To Update !` and the `Status` Series
 
 These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the [TODO insert wiki on progress report]. 
 
@@ -390,7 +386,7 @@ These labels go hand in hand with one another and serves to help members asynchr
 <p>&nbsp;</p>
 
 
-#### Dependency
+### Dependency
 
 A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is a dependency that needs to resolve before work can start. For more about dependencies, take a look at our wiki on issues and issue creation [TODO insert wiki for issue creation]
 
@@ -401,7 +397,7 @@ A dependency means that an issue requires some other work to be finished before 
 <p>&nbsp;</p>
 
 
-#### `Missing` Labels
+### `Missing` Labels
 
 Missing labels are important chiefly if you are at the stage where you can create issues. These missing labels indicate that a label of a certain series is missing from the issue, and should be added before an issue can be released for work. More information on this can be found on our wiki on issues and issue creation [TODO insert wiki for issue creation]. 
 
@@ -430,7 +426,7 @@ Missing labels are important chiefly if you are at the stage where you can creat
 <p>&nbsp;</p>
 
 
-## Labels for team leads
+# Labels for team leads
 
 * **Name**: `2 weeks inactive`
 * **Description**: 
