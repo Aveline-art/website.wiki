@@ -51,6 +51,8 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
 
 At HackForLA, we have many roles, from administrator to front end developer to user researchers. When looking for an issue to work on, besides always looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role someone needs to be to work on the issue. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have for developers, designers, and researchers.
 
+[Return to Top](#toc)
+
 * **Name**: `role: back end/devOps`
 * **Description**: Tasks for back-end developers
 * **Default**: no
@@ -109,6 +111,8 @@ At HackForLA, we have many roles, from administrator to front end developer to u
 
 The size series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with a `good first issue` and `size: good second issue` as training before they have the freedom to take issues of a much higher size. The following lists the all of our size labels from smallest to largest.
 
+[Return to Top](#toc)
+
 * **Name**: `good first issue`
 * **Description**: Good for newcomers
 * **Default**: yes
@@ -142,6 +146,8 @@ The size series represents the overall time commitment and difficulty of an issu
 # Labels for continuing members
 
 ## `Feature` Series
+
+[Return to Top](#toc)
 
 * **Name**: `Feature: Accessibility`
 * **Description**: Issues that would broaden website accessibility
@@ -234,6 +240,8 @@ The size series represents the overall time commitment and difficulty of an issu
 <p>&nbsp;</p>
 
 ## `P-Feature` Series
+
+[Return to Top](#toc)
 
 * **Name**: `P-Feature: 404 page`
 * **Description**: https://www.hackforla.org/404
@@ -388,7 +396,9 @@ The size series represents the overall time commitment and difficulty of an issu
 
 ## `To Update !` and the `Status` Series
 
-These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the [TODO insert wiki on progress report]. 
+These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the [TODO insert wiki on progress report].
+
+[Return to Top](#toc)
 
 * **Name**: `To Update !`
 * **Description**: No update has been provided
@@ -413,6 +423,8 @@ These labels go hand in hand with one another and serves to help members asynchr
 
 A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is a dependency that needs to resolve before work can start. For more about dependencies, take a look at our wiki on issues and issue creation [TODO insert wiki for issue creation]
 
+[Return to Top](#toc)
+
 * **Name**: `Dependency`
 * **Description**: An issue is blocking the completion or starting of another issue
 * **Default**: no
@@ -422,7 +434,9 @@ A dependency means that an issue requires some other work to be finished before 
 
 ## `Missing` Series
 
-Missing labels are important chiefly if you are at the stage where you can create issues. These missing labels indicate that a label of a certain series is missing from the issue, and should be added before an issue can be released for work. More information on this can be found on our wiki on issues and issue creation [TODO insert wiki for issue creation]. 
+Missing labels are important chiefly if you are at the stage where you can create issues. These missing labels indicate that a label of a certain series is missing from the issue, and should be added before an issue can be released for work. More information on this can be found on our wiki on issues and issue creation [TODO insert wiki for issue creation].
+
+[Return to Top](#toc)
 
 * **Name**: `dependency missing`
 * **Description**: 
@@ -450,6 +464,8 @@ Missing labels are important chiefly if you are at the stage where you can creat
 
 
 # Labels for team leads
+
+[Return to Top](#toc)
 
 * **Name**: `2 weeks inactive`
 * **Description**: 
