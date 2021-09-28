@@ -11,12 +11,20 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
 <p>&nbsp;</p>
 
 ## Table of Contents
-* For developers designers, and researchers
-  * Labels for new members
-  * Labels for continuing members
-  * Labels for team leads
-* For product managers
-  * [WIP]
+* Introduction
+  * Table of Contents
+* Labels for new members
+  * The `Role` Series
+  * The `Size` Series
+* Labels for continuing members
+  * The Feature and P-Feature Series
+    * `Feature` Series
+    * `P-Feature` Series
+  * Other Labels for Continuing Members
+    * `To Update !` and the `Status` Series
+    * Dependency
+    * `Missing` Series
+* Labels for team leads
 
 # Labels for new members
 
@@ -397,7 +405,7 @@ A dependency means that an issue requires some other work to be finished before 
 <p>&nbsp;</p>
 
 
-### `Missing` Labels
+### `Missing` Series
 
 Missing labels are important chiefly if you are at the stage where you can create issues. These missing labels indicate that a label of a certain series is missing from the issue, and should be added before an issue can be released for work. More information on this can be found on our wiki on issues and issue creation [TODO insert wiki for issue creation]. 
 
