@@ -6,13 +6,11 @@
   [#role]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-role-series
   [#size]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-size-series
 [#continuing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-continuing-members
-  [#features]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-feature-and-p-feature-series
-    [#feature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#feature-series
-    [#pfeature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#p-feature-series
-  [#other]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#other-labels-for-continuing-members
-    [#update]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#other-labels-for-continuing-members
-    [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#dependency
-    [#missing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#missing-series
+  [#feature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#feature-series
+  [#pfeature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#p-feature-series
+  [#update]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#other-labels-for-continuing-members
+  [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#dependency
+  [#missing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#missing-series
 [#leads]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-team-leads
 
 
@@ -40,13 +38,11 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
   * [The `Role` Series][#role]
   * [The `Size` Series][#size]
 * [Labels for continuing members][#continuing]
-  * [The `Feature` and `P-Feature` Series][#features]
-    * [`Feature` Series][#feature]
-    * [`P-Feature` Series][#pfeature]
-  * [Other Labels for Continuing Members][#other]
-    * [`To Update !` and the `Status` Series][#update]
-    * [Dependency][#dependency]
-    * [`Missing` Series][#missing]
+  * [`Feature` Series][#feature]
+  * [`P-Feature` Series][#pfeature]
+  * [`To Update !` and the `Status` Series][#update]
+  * [Dependency][#dependency]
+  * [`Missing` Series][#missing]
 * [Labels for team leads][#leads]
 
 # Labels for new members
@@ -145,9 +141,7 @@ The size series represents the overall time commitment and difficulty of an issu
 
 # Labels for continuing members
 
-## The `Feature` and `P-Feature` Series
-
-### `Feature` Series
+## `Feature` Series
 
 * **Name**: `Feature: Accessibility`
 * **Description**: Issues that would broaden website accessibility
@@ -239,7 +233,7 @@ The size series represents the overall time commitment and difficulty of an issu
 * **Usage**: 
 <p>&nbsp;</p>
 
-### `P-Feature` Series
+## `P-Feature` Series
 
 * **Name**: `P-Feature: 404 page`
 * **Description**: https://www.hackforla.org/404
@@ -392,9 +386,7 @@ The size series represents the overall time commitment and difficulty of an issu
 <p>&nbsp;</p>
 
 
-## Other Labels for Continuing Members
-
-### `To Update !` and the `Status` Series
+## `To Update !` and the `Status` Series
 
 These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the [TODO insert wiki on progress report]. 
 
@@ -417,7 +409,7 @@ These labels go hand in hand with one another and serves to help members asynchr
 <p>&nbsp;</p>
 
 
-### Dependency
+## Dependency
 
 A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is a dependency that needs to resolve before work can start. For more about dependencies, take a look at our wiki on issues and issue creation [TODO insert wiki for issue creation]
 
@@ -428,7 +420,7 @@ A dependency means that an issue requires some other work to be finished before 
 <p>&nbsp;</p>
 
 
-### `Missing` Series
+## `Missing` Series
 
 Missing labels are important chiefly if you are at the stage where you can create issues. These missing labels indicate that a label of a certain series is missing from the issue, and should be added before an issue can be released for work. More information on this can be found on our wiki on issues and issue creation [TODO insert wiki for issue creation]. 
 
