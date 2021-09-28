@@ -242,13 +242,13 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `p-Feature: Communities of Practice`
+* **Name**: `P-Feature: Communities of Practice`
 * **Description**: https://www.hackforla.org/communities-of-practice
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `p-Feature: Contact forms w usability research`
+* **Name**: `P-Feature: Contact forms w usability research`
 * **Description**: 
 * **Default**: no
 * **Usage**: 
