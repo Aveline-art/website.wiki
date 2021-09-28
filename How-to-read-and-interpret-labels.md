@@ -211,12 +211,6 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), goes h
 * **Usage**: For issues involving refactoring our JS code or liquid syntax.
 <p>&nbsp;</p>
 
-* **Name**: `Feature: Standards`
-* **Description**: 
-* **Default**: no
-* **Usage**: ???
-<p>&nbsp;</p>
-
 * **Name**: `Feature: Wiki`
 * **Description**: 
 * **Default**: no
@@ -578,6 +572,12 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 * **Description**: Requires Branching off a Feature Branch instead of gh-pages
 * **Default**: no
 * **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Standards`
+* **Description**: 
+* **Default**: no
+* **Usage**:
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Tables`
