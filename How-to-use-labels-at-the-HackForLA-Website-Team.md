@@ -12,6 +12,7 @@
   [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#dependency
   [#missing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#missing-series
 [#leads]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-team-leads
+  [#unknown]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-of-unknown-use-or-origin
 
 
 
@@ -44,6 +45,7 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
   * [Dependency][#dependency]
   * [`Missing` Series][#missing]
 * [Labels for team leads][#leads]
+  * [Labels of Unknown Origin][#unknown]
 
 # Labels for new members
 
