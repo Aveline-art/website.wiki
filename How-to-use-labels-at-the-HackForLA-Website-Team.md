@@ -51,9 +51,15 @@ Note: If you are editing these labels and find the process painful, feel free to
 
 ## The `Role` Series
 
-At HackForLA, we have many roles, from administrator to front end developer to user researchers. When looking for an issue to work on, besides always looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role someone needs to be to work on the issue. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have for developers, designers, and researchers.
+At HackForLA, we have many roles, from administrator to front end developer to user researchers. When looking for an issue to work on, besides always looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role someone needs to be to work on the issue. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have.
 
 [Return to top][#toc]
+
+* **Name**: `Role: Administrative`
+* **Description**: 
+* **Default**: no
+* **Usage**: Rarely used label, but indicates issues that requires someone with leadership level permissions to resolve.
+<p>&nbsp;</p>
 
 * **Name**: `role: back end/devOps`
 * **Description**: Tasks for back-end developers
@@ -73,6 +79,18 @@ At HackForLA, we have many roles, from administrator to front end developer to u
 * **Usage**: Denotes tasks that involves edits to our website's HTML, CSS, and JS code. Only take this issue if you are a developer.
 <p>&nbsp;</p>
 
+* **Name**: `role: legal`
+* **Description**: 
+* **Default**: no
+* **Usage**: Rarely used label, but indicates an issue that requires someone with legal expertise to resolve.
+<p>&nbsp;</p>
+
+* **Name**: `role: product`
+* **Description**: Product Management
+* **Default**: no
+* **Usage**: Denotes issues that involves work relating to the quality of the website, and interfacing with stakeholders. Only take this issue if you are a product manager.
+<p>&nbsp;</p>
+
 * **Name**: `role: user research`
 * **Description**: 
 * **Default**: no
@@ -83,30 +101,6 @@ At HackForLA, we have many roles, from administrator to front end developer to u
 * **Description**: Tasks for writers
 * **Default**: no
 * **Usage**: Denotes issues that involves any kind of documentation writing, such as this wiki! Anyone can be a writer!
-<p>&nbsp;</p>
-
-* **Name**: `Role: Administrative`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: hfla leadership`
-* **Description**: Any issue that the blocker is a resource controlled by HfLA leadership
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: legal`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: product`
-* **Description**: Product Management
-* **Default**: no
-* **Usage**: 
 <p>&nbsp;</p>
 
 ## The `Size` Series
@@ -601,6 +595,12 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 
 * **Name**: `Research`
 * **Description**: Tasks for researchers
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `role: hfla leadership`
+* **Description**: Any issue that the blocker is a resource controlled by HfLA leadership
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
