@@ -143,6 +143,8 @@ The size series represents the overall time commitment and difficulty of an issu
 
 ## `Feature` Series
 
+The `Feature` series and the `P-feature` series (see [below][#pfeature]), goes hand in hand with one another. These labels indicates, broadly, what the issue involves. For example, an issue marked with `Feature: Accessibility` means that the issue relates to accessibility of our website or our repository. The main different between `Feature` and `P-feature` is that the `P-feature` series are reserved to note the pages of our website that the issue concerns, while `Feature` involves activity outside of our website's pages. Normally, a developer does not need to know about these labels at all. However, continuing members are expected to create issues, and these labels are required when completing an issue. For more information on issue creation, visit [TODO wiki on issue creation].
+
 [Return to top][#toc]
 
 * **Name**: `Feature: Accessibility`
@@ -236,6 +238,8 @@ The size series represents the overall time commitment and difficulty of an issu
 <p>&nbsp;</p>
 
 ## `P-Feature` Series
+
+The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, the each label of the `P-Feature` series involves either a page of our website, or a reusable component.
 
 [Return to top][#toc]
 
