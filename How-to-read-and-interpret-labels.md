@@ -154,91 +154,73 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), goes h
 * **Name**: `Feature: Accessibility`
 * **Description**: Issues that would broaden website accessibility
 * **Default**: no
-* **Usage**: 
+* **Usage**: This label is used for anything accessibility related, such as performing an audit of alt text throughout the website.
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Administrative`
 * **Description**: Administrative chores etc.
 * **Default**: no
-* **Usage**: 
+* **Usage**: A label that goes hand in hand with the `role: administrator` label. This means the issue involves altering something only accessible to admins, such as our repository settings.
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Analytics`
 * **Description**: google analytics
 * **Default**: no
-* **Usage**: 
+* **Usage**: For issues that involves Google analytics or something similar. Usually involves something data intensive.
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Board/GitHub Maintenance`
 * **Description**: Project board maintenance that we have to do repeatedly
 * **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Design system`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Feature Branch`
-* **Description**: Requires Branching off a Feature Branch instead of gh-pages
-* **Default**: no
-* **Usage**: 
+* **Usage**: For issues involving organizing our GitHub repository, such as our [project board] [TODO link to project board]
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Infrastructure`
 * **Description**: For changes on site technical architecture
 * **Default**: no
-* **Usage**: 
+* **Usage**: For issues involving changing our site [architecture][TODO link to architecture].
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Onboarding/Contributing.md`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
+* **Usage**: For issues involving our [CONTRIBUTING.md][TODO link to md]
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Refactor CSS`
 * **Description**: Page is working fine - CSS needs changes to become consistent with other pages
 * **Default**: no
-* **Usage**: 
+* **Usage**: For issues involving refactoring our CSS code.
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Refactor GHA`
 * **Description**: Refactoring GitHub actions to fit latest architectural norms
 * **Default**: no
-* **Usage**: 
+* **Usage**: For issues involving refactoring our [GitHub actions][TODO link to GHA wiki].
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Refactor HTML`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
+* **Usage**: For issues involving refactoring our HTML.
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Refactor JS / Liquid`
 * **Description**: Page is working fine - JS / Liquid needs changes to become consistent with other pages
 * **Default**: no
-* **Usage**: 
+* **Usage**: For issues involving refactoring our JS code or liquid syntax.
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Standards`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Feature: Tables`
-* **Description**: We are going to use Tables to try to manage all HfLA members (including automating onboarding)
-* **Default**: no
-* **Usage**: 
+* **Usage**: ???
 <p>&nbsp;</p>
 
 * **Name**: `Feature: Wiki`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
+* **Usage**: For issues involving our wiki. If you are reading this, you are at our wiki!
 <p>&nbsp;</p>
 
 <br>
@@ -586,6 +568,23 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 * **Usage**: 
 <p>&nbsp;</p>
 
+* **Name**: `Feature: Design system`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Feature Branch`
+* **Description**: Requires Branching off a Feature Branch instead of gh-pages
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Feature: Tables`
+* **Description**: We are going to use Tables to try to manage all HfLA members (including automating onboarding)
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
 
 * **Name**: `HOLD`
 * **Description**: Not ready to be worked on yet
