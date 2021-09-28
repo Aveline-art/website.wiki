@@ -148,7 +148,7 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), goes h
 [Return to top][#toc]
 
 <details>
-<summary>`Feature`</summary>
+<summary>Click to open</summary>
 <br>
 
 * **Name**: `Feature: Accessibility`
@@ -249,6 +249,10 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), goes h
 The `P-Feature` series go together with the `Feature` series (see [above][#feature]). In general, the each label of the `P-Feature` series involves either a page of our website, or a reusable component.
 
 [Return to top][#toc]
+
+<details>
+<summary>Click to open</summary>
+<br>
 
 * **Name**: `P-Feature: 404 page`
 * **Description**: https://www.hackforla.org/404
@@ -399,6 +403,9 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
+
+<br>
+</details>
 
 
 ## `To Update !` and the `Status` Series
