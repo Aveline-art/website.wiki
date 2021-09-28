@@ -40,7 +40,7 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
   * [The `Role` Series][#role]
   * [The `Size` Series][#size]
 * [Labels for continuing members][#continuing]
-  * [The Feature and P-Feature Series][#features]
+  * [The `Feature` and `P-Feature` Series][#features]
     * [`Feature` Series][#feature]
     * [`P-Feature` Series][#pfeature]
   * [Other Labels for Continuing Members][#other]
@@ -145,7 +145,7 @@ The size series represents the overall time commitment and difficulty of an issu
 
 # Labels for continuing members
 
-## The Feature and P-Feature Series
+## The `Feature` and `P-Feature` Series
 
 ### `Feature` Series
 
