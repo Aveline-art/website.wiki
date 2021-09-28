@@ -24,7 +24,7 @@ The following are labels that are important for developers and designers. This s
 
 ## Labels for new members
 
-### The Role Series
+### The `Role` Series
 
 At HackForLA, we have many roles, from administrator to front end developer to user researchers. When looking for an issue to work on, besides always looking in the [Prioritized backlog](https://github.com/hackforla/website/projects/7#column-7198257), you must also be able to differentiate between issues that are for a developer vs for other teams. Our role labels are used to mark the role someone needs to be to work on the issue. You will recognize these labels because they are prefixed with `role: [name of role]`, for example `role: design`. The following are the role labels we have for developers, designers, and researchers.
 
@@ -58,7 +58,7 @@ At HackForLA, we have many roles, from administrator to front end developer to u
 * **Usage**: Denotes issues that involves any kind of documentation writing, such as this wiki! Anyone can be a writer!
 <p>&nbsp;</p>
 
-### The Size Series
+### The `Size` Series
 
 The size series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with a `good first issue` and `size: good second issue` as training before they have the freedom to take issues of a much higher size. The following lists the all of our size labels from smallest to largest.
 
@@ -67,7 +67,6 @@ The size series represents the overall time commitment and difficulty of an issu
 * **Default**: yes
 * **Usage**: Issues that are reserved to our newest members. This should be your first official issue! Most issues of this size involves changing only one small line of code.
 <p>&nbsp;</p>
-
 
 * **Name**: `Size: Good second issue`
 * **Description**: 
@@ -97,98 +96,7 @@ The size series represents the overall time commitment and difficulty of an issu
 
 ### The Feature and P-Feature Series
 
-
-
-* **Name**: `size: missing`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-
-* **Name**: `2 weeks inactive`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `automation`
-* **Description**: for manulal github board maintenance actions that are going to be automated
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Blockers`
-* **Description**: Factors are preventing progress
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Bug`
-* **Description**: Something isn't working
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Collaborative Work`
-* **Description**: Work to be completed during meeting times
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Dependencies`
-* **Description**: Pull requests that update a dependency file
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Dependency`
-* **Description**: An issue is blocking the completion or starting of another issue
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `dependency missing`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Discussion`
-* **Description**: Starting point for gathering further information and/or feedback
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `documentation`
-* **Description**: Documentation creation
-* **Default**: yes
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `duplicate`
-* **Description**: This issue or pull request already exists
-* **Default**: yes
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `enhancement`
-* **Description**: New feature or request suggestion
-* **Default**: yes
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `external info needed`
-* **Description**: Need more information before proceeding
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Feature Missing`
-* **Description**: This label means that the issue needs to be linked to a precise feature label.
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
+#### `Feature` Series
 
 * **Name**: `Feature: Accessibility`
 * **Description**: Issues that would broaden website accessibility
@@ -280,35 +188,8 @@ The size series represents the overall time commitment and difficulty of an issu
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `Fun: Third Issue`
-* **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
+#### `P-Feature` Series
 
-* **Name**: `HOLD`
-* **Description**: Not ready to be worked on yet
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Issue Incomplete`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `need more info to release to backlog/icebox`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `new-win-submission`
-* **Description**: None
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
 
 * **Name**: `P-Feature: 404 page`
 * **Description**: https://www.hackforla.org/404
@@ -456,6 +337,134 @@ The size series represents the overall time commitment and difficulty of an issu
 
 * **Name**: `P-Feature: Wins Page`
 * **Description**: https://www.hackforla.org/wins/
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+
+
+
+
+
+
+* **Name**: `size: missing`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+
+* **Name**: `2 weeks inactive`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `automation`
+* **Description**: for manulal github board maintenance actions that are going to be automated
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Blockers`
+* **Description**: Factors are preventing progress
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Bug`
+* **Description**: Something isn't working
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Collaborative Work`
+* **Description**: Work to be completed during meeting times
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Dependencies`
+* **Description**: Pull requests that update a dependency file
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Dependency`
+* **Description**: An issue is blocking the completion or starting of another issue
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `dependency missing`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Discussion`
+* **Description**: Starting point for gathering further information and/or feedback
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `documentation`
+* **Description**: Documentation creation
+* **Default**: yes
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `duplicate`
+* **Description**: This issue or pull request already exists
+* **Default**: yes
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `enhancement`
+* **Description**: New feature or request suggestion
+* **Default**: yes
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `external info needed`
+* **Description**: Need more information before proceeding
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Feature Missing`
+* **Description**: This label means that the issue needs to be linked to a precise feature label.
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+
+* **Name**: `Fun: Third Issue`
+* **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `HOLD`
+* **Description**: Not ready to be worked on yet
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Issue Incomplete`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `need more info to release to backlog/icebox`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `new-win-submission`
+* **Description**: None
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
