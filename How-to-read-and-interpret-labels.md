@@ -18,17 +18,6 @@
 <!-- Reference Links Other -->
 
 
-<details>
-<summary>Title</summary>
-<br>
-
-* 123
-* 456
-
-<br>
-</details>
-
-
 # Introduction
 
 Labels are the backbone of how we organize our massive project. These labels are marked on our issues and gives a small piece of information that quickly summarizes the content of the issue. We have plenty of labels, and not all of their uses are apparent to a typical GitHub user. Therefore, this guide is made to introduce you to labels, how to read them, and how to use them effectively!
@@ -158,6 +147,10 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), goes h
 
 [Return to top][#toc]
 
+<details>
+<summary>`Feature`</summary>
+<br>
+
 * **Name**: `Feature: Accessibility`
 * **Description**: Issues that would broaden website accessibility
 * **Default**: no
@@ -247,6 +240,9 @@ The `Feature` series and the `P-feature` series (see [below][#pfeature]), goes h
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
+
+<br>
+</details>
 
 ## `P-Feature` Series
 
