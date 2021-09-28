@@ -1,7 +1,7 @@
 <!-- Reference Links ToC -->
 
 [#intro]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#introduction
-  [#ToC]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#table-of-contents
+  [#toc]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#table-of-contents
 [#new]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-new-members
   [#role]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-role-series
   [#size]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-size-series
@@ -34,20 +34,20 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
 <p>&nbsp;</p>
 
 ## Table of Contents
-* [Introduction](https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#introduction)
-  * Table of Contents
-* Labels for new members
-  * The `Role` Series
-  * The `Size` Series
-* Labels for continuing members
-  * The Feature and P-Feature Series
-    * `Feature` Series
-    * `P-Feature` Series
-  * Other Labels for Continuing Members
-    * `To Update !` and the `Status` Series
-    * Dependency
-    * `Missing` Series
-* Labels for team leads
+* [Introduction][#intro]
+  * [Table of Contents][#toc]
+* [Labels for new members][#new]
+  * [The `Role` Series][#role]
+  * [The `Size` Series][#size]
+* [Labels for continuing members][#continuing]
+  * [The Feature and P-Feature Series][#features]
+    * [`Feature` Series][#feature]
+    * [`P-Feature` Series][#pfeature]
+  * [Other Labels for Continuing Members][#other]
+    * [`To Update !` and the `Status` Series][#update]
+    * [Dependency][#dependency]
+    * [`Missing` Series][#missing]
+* [Labels for team leads][#leads]
 
 # Labels for new members
 
