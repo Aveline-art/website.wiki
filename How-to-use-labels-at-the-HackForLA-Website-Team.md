@@ -30,7 +30,7 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
 * **Usage**: Notes on how this label is used at HackForLA.
 <p>&nbsp;</p>
 
-Note: If you are editing these labels and find that they are pain, feel free to take up [#2228](https://github.com/hackforla/website/issues/2228) to investigate ways to automate the process!
+Note: If you are editing these labels and find the process painful, feel free to take up [#2228](https://github.com/hackforla/website/issues/2228) to investigate ways to automate the process!
 
 ## Table of Contents
 * [Introduction][#intro]
