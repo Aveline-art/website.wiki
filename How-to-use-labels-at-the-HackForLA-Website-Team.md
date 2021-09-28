@@ -1,3 +1,26 @@
+<!-- Reference Links ToC -->
+
+[#intro]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#introduction
+  [#ToC]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#table-of-contents
+[#new]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-new-members
+  [#role]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-role-series
+  [#size]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-size-series
+[#continuing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-continuing-members
+  [#features]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#the-feature-and-p-feature-series
+    [#feature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#feature-series
+    [#pfeature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#p-feature-series
+  [#other]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#other-labels-for-continuing-members
+    [#update]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#other-labels-for-continuing-members
+    [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#dependency
+    [#missing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#missing-series
+[#leads]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-team-leads
+
+
+
+<!-- Reference Links Other -->
+
+
+
 # Introduction
 
 Labels are the backbone of how we organize our massive project. These labels are marked on our issues and gives a small piece of information that quickly summarizes the content of the issue. We have plenty of labels, and not all of their uses are apparent to a typical GitHub user. Therefore, this guide is made to introduce you to labels, how to read them, and how to use them effectively!
@@ -11,7 +34,7 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
 <p>&nbsp;</p>
 
 ## Table of Contents
-* Introduction
+* [Introduction](https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#introduction)
   * Table of Contents
 * Labels for new members
   * The `Role` Series
