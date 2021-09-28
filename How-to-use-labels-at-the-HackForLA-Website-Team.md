@@ -45,7 +45,7 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
   * [Dependency][#dependency]
   * [`Missing` Series][#missing]
 * [Labels for team leads][#leads]
-  * [Labels of Unknown Origin][#unknown]
+  * [Labels of Unknown Use or Origin][#unknown]
 
 # Labels for new members
 
