@@ -58,6 +58,30 @@ At HackForLA, we have many roles, from administrator to front end developer to u
 * **Usage**: Denotes issues that involves any kind of documentation writing, such as this wiki! Anyone can be a writer!
 <p>&nbsp;</p>
 
+* **Name**: `Role: Administrative`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `role: hfla leadership`
+* **Description**: Any issue that the blocker is a resource controlled by HfLA leadership
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `role: legal`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `role: product`
+* **Description**: Product Management
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
 ### The `Size` Series
 
 The size series represents the overall time commitment and difficulty of an issue. At HackForLA, all newcomers start with a `good first issue` and `size: good second issue` as training before they have the freedom to take issues of a much higher size. The following lists the all of our size labels from smallest to largest.
@@ -189,7 +213,6 @@ The size series represents the overall time commitment and difficulty of an issu
 <p>&nbsp;</p>
 
 #### `P-Feature` Series
-
 
 * **Name**: `P-Feature: 404 page`
 * **Description**: https://www.hackforla.org/404
@@ -342,23 +365,125 @@ The size series represents the overall time commitment and difficulty of an issu
 <p>&nbsp;</p>
 
 
+### Other Labels for Continuing Members
+
+#### `To Update !` and the `Status` Series
+
+These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the [TODO insert wiki on progress report]. 
+
+* **Name**: `To Update !`
+* **Description**: No update has been provided
+* **Default**: no
+* **Usage**: This label indicates that a an issue had not had updates for a while and we would like to know what is going on. The goal here is to not be intrusive, but to quickly locate team members that need help, and provide a platform to communicate their needs. This label is automatic, and should never be added manually.
+<p>&nbsp;</p>
+
+* **Name**: `Status: Updated`
+* **Description**: No blockers and update is ready for review
+* **Default**: no
+* **Usage**: This label is used to indicate that an update has been made on an issue. This label is always added manually when instructed to do so, so please do not use it randomly!
+<p>&nbsp;</p>
+
+* **Name**: `Status: Help Wanted`
+* **Description**: Internal assistance is required to make progress
+* **Default**: no
+* **Usage**: This label can be used whenever you need help! Regardless if it is a big or small problem, by adding this label to your issue, a member of the team will come along like a fairy godmother and find out what is going on. Conversely, if you see this label on an issue, it is a good chance for you to practice being a mentor to someone!
+<p>&nbsp;</p>
 
 
+#### Dependency
+
+A dependency means that an issue requires some other work to be finished before this issue can start. For example, if we need to create a new component, but we are in the middle of reorganizing our CSS, it is not best to create a new component now. Therefore, we need to add a `Dependency` label to indicate that there is a dependency that needs to resolve before work can start. For more about dependencies, take a look at our wiki on issues and issue creation [TODO insert wiki for issue creation]
+
+* **Name**: `Dependency`
+* **Description**: An issue is blocking the completion or starting of another issue
+* **Default**: no
+* **Usage**: A label that is placed on any issue with a dependency, meaning another issue needs to be resolved before work can begin.
+<p>&nbsp;</p>
 
 
+#### `Missing` Labels
+
+Missing labels are important chiefly if you are at the stage where you can create issues. These missing labels indicate that a label of a certain series is missing from the issue, and should be added before an issue can be released for work. More information on this can be found on our wiki on issues and issue creation [TODO insert wiki for issue creation]. 
+
+* **Name**: `dependency missing`
+* **Description**: 
+* **Default**: no
+* **Usage**: Rarely used, but indicates that an issue has a missing dependency in its description. Usually, a comment on the issue will clarify what edits to the description are needed.
+<p>&nbsp;</p>
+
+* **Name**: `Feature Missing`
+* **Description**: This label means that the issue needs to be linked to a precise feature label.
+* **Default**: no
+* **Usage**: This label means that either a `Feature` or `P-Feature` series label is missing from the issue. Chiefly used by leadership to mark issues that are missing labels and indicates that the issue creator needs to add the missing label.
+<p>&nbsp;</p>
 
 * **Name**: `size: missing`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
+* **Usage**: This label means that a `Size` series label is missing from the issue. Chiefly used by leadership to mark issues that are missing labels and indicates that the issue creator needs to add the missing label.
 <p>&nbsp;</p>
 
+* **Name**: `role missing`
+* **Description**: 
+* **Default**: no
+* **Usage**: This label means that a `Role` series label is missing from the issue. Chiefly used by leadership to mark issues that are missing labels and indicates that the issue creator needs to add the missing label.
+<p>&nbsp;</p>
+
+
+## Labels for team leads
 
 * **Name**: `2 weeks inactive`
 * **Description**: 
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
+
+
+* **Name**: `Collaborative Work`
+* **Description**: Work to be completed during meeting times
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Discussion`
+* **Description**: Starting point for gathering further information and/or feedback
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+
+* **Name**: `Fun: Third Issue`
+* **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `new-win-submission`
+* **Description**: None
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Ready for Milestone`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `time sensitive`
+* **Description**: Needs to be worked on by a particular timeframe
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Transfer to VRMS`
+* **Description**: Needs to be transferred from the hfla website GitHub repo to the VRMS GitHub repo
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+
+### Labels of Unknown Use or Origin
 
 * **Name**: `automation`
 * **Description**: for manulal github board maintenance actions that are going to be automated
@@ -378,32 +503,8 @@ The size series represents the overall time commitment and difficulty of an issu
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `Collaborative Work`
-* **Description**: Work to be completed during meeting times
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
 * **Name**: `Dependencies`
 * **Description**: Pull requests that update a dependency file
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Dependency`
-* **Description**: An issue is blocking the completion or starting of another issue
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `dependency missing`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Discussion`
-* **Description**: Starting point for gathering further information and/or feedback
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
@@ -432,18 +533,6 @@ The size series represents the overall time commitment and difficulty of an issu
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `Feature Missing`
-* **Description**: This label means that the issue needs to be linked to a precise feature label.
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-
-* **Name**: `Fun: Third Issue`
-* **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
 
 * **Name**: `HOLD`
 * **Description**: Not ready to be worked on yet
@@ -463,19 +552,7 @@ The size series represents the overall time commitment and difficulty of an issu
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `new-win-submission`
-* **Description**: None
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
 * **Name**: `Ready for dev issue`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Ready for Milestone`
 * **Description**: 
 * **Default**: no
 * **Usage**: 
@@ -483,48 +560,6 @@ The size series represents the overall time commitment and difficulty of an issu
 
 * **Name**: `Research`
 * **Description**: Tasks for researchers
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role missing`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Role: Administrative`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: hfla leadership`
-* **Description**: Any issue that the blocker is a resource controlled by HfLA leadership
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: legal`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `role: product`
-* **Description**: Product Management
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Status: Help Wanted`
-* **Description**: Internal assistance is required to make progress
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Status: Updated`
-* **Description**: No blockers and update is ready for review
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
@@ -537,24 +572,6 @@ The size series represents the overall time commitment and difficulty of an issu
 
 * **Name**: `test`
 * **Description**: None
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `time sensitive`
-* **Description**: Needs to be worked on by a particular timeframe
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `To Update !`
-* **Description**: No update has been provided
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `Transfer to VRMS`
-* **Description**: Needs to be transferred from the hfla website GitHub repo to the VRMS GitHub repo
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
