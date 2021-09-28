@@ -8,7 +8,7 @@
 [#continuing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-continuing-members
   [#feature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#feature-series
   [#pfeature]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#p-feature-series
-  [#update]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#other-labels-for-continuing-members
+  [#update]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#to-update--and-the-status-series
   [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#dependency
   [#missing]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#missing-series
 [#leads]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-for-team-leads
