@@ -15,9 +15,7 @@
   [#unknown]: https://github.com/Aveline-art/website/wiki/How-to-use-labels-at-the-HackForLA-Website-Team#labels-of-unknown-use-or-origin
 
 
-
 <!-- Reference Links Other -->
-
 
 
 # Introduction
@@ -31,6 +29,8 @@ The rest of this wiki will list all the labels we have at HackForLA along with a
 * **Default**: Whether or not the label is pre-made by GitHub for every repository
 * **Usage**: Notes on how this label is used at HackForLA.
 <p>&nbsp;</p>
+
+Note: If you are editing these labels and find that they are pain, feel free to take up [#2228](https://github.com/hackforla/website/issues/2228) to investigate ways to automate the process!
 
 ## Table of Contents
 * [Introduction][#intro]
@@ -521,6 +521,8 @@ Missing labels are important chiefly if you are at the stage where you can creat
 
 
 ### Labels of Unknown Use or Origin
+
+These labels are labels whose use is very rare and overlap with other labels. Most of these labels were created a long time ago and so their use has become muddled as the website evolved. For all intents an purposes, these labels are not to be used, and should be audited. The state of these labels are liable to change as part of [#1983](https://github.com/hackforla/website/issues/1983).
 
 [Return to top][#toc]
 
