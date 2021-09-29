@@ -475,27 +475,30 @@ This label is an automatic label used only on an automatic issue. This issue, th
 <p>&nbsp;</p>
 
 ## `Ready for Milestone`
+The `Ready for Milestone` label is a label chiefly used to mark that an issue is of good quality and is ready to be approved for adding to the backlog. You can learn more about this label from our wiki on issue creation [TODO wiki on issue creation]. This gist of this label is that it is added to issues on the Issue approval column [TODO link to approvial] to signal to the product team that the issue has been created and edited. Only team leads should ever put on this label as they are responsible for editing issues.
 
 * **Name**: `Ready for Milestone`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
+* **Usage**: Only to be used by a lead on issues in the Issue approval column. It is only used to indicate that an issue is fully-formed according to the standards of the team lead.
 <p>&nbsp;</p>
 
 ## `time sensitive`
+This label is not to be of concern to anyone besides the product team. This label is placed on issues that are considered of high importance *relative to the milestone* (to learn more about milestone, visit [TODO milestone wiki]). This means that an issue marked with a milestone, say 03, is only considered important against all other 03 milestone issues. This label is chiefly used by the product team.
 
 * **Name**: `time sensitive`
 * **Description**: Needs to be worked on by a particular timeframe
 * **Default**: no
-* **Usage**: 
+* **Usage**: Only used by the product team to mark issues that are of great importance when compared to other issues of the same milestone.
 <p>&nbsp;</p>
 
 ## `Transfer to VRMS`
+This rarely-used label are for issues that requires transferred to another project, because they have been erroneously made in our repository. This label is created because not every member of the team has the permissions to perform issue transfers.
 
 * **Name**: `Transfer to VRMS`
 * **Description**: Needs to be transferred from the hfla website GitHub repo to the VRMS GitHub repo
 * **Default**: no
-* **Usage**: 
+* **Usage**: Can be added by anyone to an issue that does not belong in our repository. This will signal to an admin team member to move the issue to the appropriate repository.
 <p>&nbsp;</p>
 
 
