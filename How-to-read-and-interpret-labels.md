@@ -508,6 +508,10 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 
 [Return to top][#toc]
 
+<details>
+<summary>Click to open</summary>
+<br>
+
 * **Name**: `automation`
 * **Description**: for manulal github board maintenance actions that are going to be automated
 * **Default**: no
@@ -693,6 +697,9 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 * **Default**: yes
 * **Usage**: 
 <p>&nbsp;</p>
+
+<br>
+</details>
 
 
 
