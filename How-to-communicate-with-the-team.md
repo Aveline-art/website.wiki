@@ -47,3 +47,7 @@ Whatever you do, do not ask, "Can you help me?", because the answer will always 
 ## How do I let the team know I will be gone for the next X days?
 
 This is usually indicated on your progress report. For the blockers or ETA section, note the time frame you will be gone. This way the team knows that it is thorough no fault of your own that the issue is being stalled. This prevents us from accidentally assuming you disappeared and removing you from your issue.
+
+## I want to leave the team. What do I need to do?
+
+Contact a team lead and let them know about your departure. They can sort out the project board and make sure that everything is in order. Good luck in your future endeavors!
