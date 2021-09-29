@@ -248,18 +248,6 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `P-Feature: Contact forms w usability research`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `P-Feature: Contributors`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
 * **Name**: `P-Feature: Credit`
 * **Description**: https://www.hackforla.org/credits/
 * **Default**: no
@@ -278,10 +266,10 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `p-Feature: Footer`
+* **Name**: `P-Feature: Footer`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
+* **Usage**: Used for edits to our footer component.
 <p>&nbsp;</p>
 
 * **Name**: `P-Feature: Getting Started`
@@ -299,7 +287,7 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 * **Name**: `P-Feature: Impact`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
+* **Usage**: This is for our future impact page.
 <p>&nbsp;</p>
 
 * **Name**: `P-Feature: Join Page`
@@ -311,35 +299,11 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 * **Name**: `P-Feature: Navigation`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `P-Feature: Open roles`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `P-Feature: Organizational Page`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `P-Feature: Privacy Policy`
-* **Description**: 
-* **Default**: no
-* **Usage**: 
+* **Usage**: Used for edits to our navbar component.
 <p>&nbsp;</p>
 
 * **Name**: `P-Feature: Program Area`
 * **Description**: https://www.hackforla.org/program-areas
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
-* **Name**: `p-feature: program area detail page`
-* **Description**: 
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
@@ -356,8 +320,8 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 * **Usage**: 
 <p>&nbsp;</p>
 
-* **Name**: `p-Feature: Projects page`
-* **Description**: The page that lists all the projects https://www.hackforla.org/projects/
+* **Name**: `P-Feature: Projects page`
+* **Description**: https://www.hackforla.org/projects/
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
@@ -510,7 +474,7 @@ Missing labels are important chiefly if you are at the stage where you can creat
 
 # Labels of unknown use or origin
 
-These labels are labels whose use is very rare and overlap with other labels. Most of these labels were created a long time ago and so their use has become muddled as the website evolved. For all intents an purposes, these labels are not to be used, and should be audited. The state of these labels are liable to change as part of [#1983](https://github.com/hackforla/website/issues/1983).
+These labels are labels whose use is very rare and overlap with other labels. Most of these labels were created a long time ago and so their use has become muddled as the website evolved. Some of them might even be used erroneously! For all intents an purposes, these labels are not to be used, and should be audited. The state of these labels are liable to change as part of [#1983](https://github.com/hackforla/website/issues/1983).
 
 [Return to top][#toc]
 
@@ -599,6 +563,42 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 <p>&nbsp;</p>
 
 * **Name**: `need more info to release to backlog/icebox`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `P-Feature: Contact forms w usability research`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `P-Feature: Contributors`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `P-Feature: Open roles`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `P-Feature: Organizational Page`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `P-Feature: Privacy Policy`
+* **Description**: 
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `p-feature: program area detail page`
 * **Description**: 
 * **Default**: no
 * **Usage**: 
