@@ -24,7 +24,11 @@ First of all, so sorry that you feel this way! It can be nerve-wracking to speak
 
 ## How do I ask for help on my issue?
 
-## I need help on my issue, but I cannot make a meeting. What do I do?
+When you need help on your issue, there are 3 things you can do:
+
+1. Bring it up during a meeting and move your issue to the Development meeting discussion column.
+2. Attach the `Status: Help Wanted` label to the issue and pull request, if available.
+3. Write questions, with screenshots, if any, on your issue, and link your issue in our slack channel.
 
 ## Do I need to update my issue weekly by Sunday?
 
