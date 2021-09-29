@@ -6,7 +6,21 @@ Salutations! This wiki is all about being an effective communicator with the tea
 
 ## Table of Contents
 
+# How to Give Weekly Progress Updates
+
+# 
+
 # Frequently Asked Questions
+
+## Who do I contact if I cannot make a meeting?
+
+There is no one you need to contact at all. All of us are here on a volunteer basis, so it is perfectly fine to miss a meeting. That said, although the meeting will be missed, you still need to make sure your issue is not blocked. Therefore, if you need help on your issue, but cannot go over it during a meeting, please either send a message on our slack channel, put up a `Status: Help Wanted` label, or place your issue in the developer meeting discussion column.
+
+## I want to chime in with something over Zoom but I am being talked over. What can I do?
+
+First of all, so sorry that you feel this way! It can be nerve-wracking to speak up in a room full of people you do not know (and even if you do know them). It is perfectly fine to not say anything, but when you want to get a word in, the best way is to use Zoom's ability to raise hand. This will signal to the facilitator to get to you and your needs.
+
+[TODO] gif to raise hand
 
 ## How do I ask for help on my issue?
 
