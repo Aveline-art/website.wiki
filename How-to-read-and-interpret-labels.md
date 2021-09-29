@@ -16,9 +16,9 @@
   [#collab]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#collaborative-work
   [#fun]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#fun-third-issue
   [#newwin]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#new-win-submission
-  [#milestone]: 
-  [#sensitive]:
-  [#vrms]:
+  [#milestone]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#ready-for-milestone
+  [#sensitive]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#time-sensitive
+  [#vrms]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#transfer-to-vrms
 [#unknown]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-of-unknown-use-or-origin
 
 
