@@ -6,9 +6,9 @@
   [#role]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#the-role-series
   [#size]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#the-size-series
 [#continuing]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-continuing-members
+  [#update]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#to-update--and-the-status-series
   [#feature]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#feature-series
   [#pfeature]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#p-feature-series
-  [#update]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#to-update--and-the-status-series
   [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#dependency
   [#missing]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#missing-series
 [#leads]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-team-leads
@@ -46,9 +46,9 @@ Note: If you are editing these labels and find the process painful, feel free to
   * [The `Role` Series][#role]
   * [The `Size` Series][#size]
 * [Labels for continuing members][#continuing]
+  * [`To Update !` and the `Status` Series][#update]
   * [`Feature` Series][#feature]
   * [`P-Feature` Series][#pfeature]
-  * [`To Update !` and the `Status` Series][#update]
   * [`Dependency`][#dependency]
   * [`Missing` Series][#missing]
 * [Labels for team leads][#leads]
@@ -154,6 +154,31 @@ The size series represents the overall time commitment and difficulty of an issu
 <p>&nbsp;</p>
 
 # Labels for continuing members
+
+## `To Update !` and the `Status` Series
+
+These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the [TODO insert wiki on progress report].
+
+[Return to top][#toc]
+
+* **Name**: `To Update !`
+* **Description**: No update has been provided
+* **Default**: no
+* **Usage**: This label indicates that a an issue had not had updates for a while and we would like to know what is going on. The goal here is to not be intrusive, but to quickly locate team members that need help, and provide a platform to communicate their needs. This label is automatic, and should never be added manually.
+<p>&nbsp;</p>
+
+* **Name**: `Status: Updated`
+* **Description**: No blockers and update is ready for review
+* **Default**: no
+* **Usage**: This label is used to indicate that an update has been made on an issue. This label is always added manually when instructed to do so, so please do not use it randomly!
+<p>&nbsp;</p>
+
+* **Name**: `Status: Help Wanted`
+* **Description**: Internal assistance is required to make progress
+* **Default**: no
+* **Usage**: This label can be used whenever you need help! Regardless if it is a big or small problem, by adding this label to your issue, a member of the team will come along like a fairy godmother and find out what is going on. Conversely, if you see this label on an issue, it is a good chance for you to practice being a mentor to someone!
+<p>&nbsp;</p>
+
 
 ## `Feature` Series
 
@@ -360,31 +385,6 @@ The `P-Feature` series go together with the `Feature` series (see [above][#featu
 
 <br>
 </details>
-
-
-## `To Update !` and the `Status` Series
-
-These labels go hand in hand with one another and serves to help members asynchronously communicate the status on their issues. They are chiefly used to improve communication with the team. These labels enables us to help one another despite being volunteers with different work/life/volunteer schedules. To learn more about communication with the team, please visit the [TODO insert wiki on progress report].
-
-[Return to top][#toc]
-
-* **Name**: `To Update !`
-* **Description**: No update has been provided
-* **Default**: no
-* **Usage**: This label indicates that a an issue had not had updates for a while and we would like to know what is going on. The goal here is to not be intrusive, but to quickly locate team members that need help, and provide a platform to communicate their needs. This label is automatic, and should never be added manually.
-<p>&nbsp;</p>
-
-* **Name**: `Status: Updated`
-* **Description**: No blockers and update is ready for review
-* **Default**: no
-* **Usage**: This label is used to indicate that an update has been made on an issue. This label is always added manually when instructed to do so, so please do not use it randomly!
-<p>&nbsp;</p>
-
-* **Name**: `Status: Help Wanted`
-* **Description**: Internal assistance is required to make progress
-* **Default**: no
-* **Usage**: This label can be used whenever you need help! Regardless if it is a big or small problem, by adding this label to your issue, a member of the team will come along like a fairy godmother and find out what is going on. Conversely, if you see this label on an issue, it is a good chance for you to practice being a mentor to someone!
-<p>&nbsp;</p>
 
 
 ## Dependency
