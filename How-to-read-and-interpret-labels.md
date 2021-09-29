@@ -482,11 +482,15 @@ This label is an automatic label used only on an automatic issue. This issue, th
 * **Usage**: 
 <p>&nbsp;</p>
 
+## `time sensitive`
+
 * **Name**: `time sensitive`
 * **Description**: Needs to be worked on by a particular timeframe
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
+
+## `Transfer to VRMS`
 
 * **Name**: `Transfer to VRMS`
 * **Description**: Needs to be transferred from the hfla website GitHub repo to the VRMS GitHub repo
