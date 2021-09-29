@@ -42,7 +42,7 @@ Note: If you are editing these labels and find the process painful, feel free to
   * [`Feature` Series][#feature]
   * [`P-Feature` Series][#pfeature]
   * [`To Update !` and the `Status` Series][#update]
-  * [Dependency][#dependency]
+  * [`Dependency`][#dependency]
   * [`Missing` Series][#missing]
 * [Labels for team leads][#leads]
 * [Labels of unknown use or origin][#unknown]
@@ -421,37 +421,46 @@ Missing labels are important chiefly if you are at the stage where you can creat
 
 [Return to top][#toc]
 
+## `2 weeks inactive`
+
+The `2 weeks inactive` label is automatically placed on an issue. It marks that no updates had been made on an assigned issue, and signals that the assignee might be stuck. The action to take after noticing this label is to 1) contact the assignee to find out if they are still working on the issue and 2) if no response is made after 3 days, recycle the issue back into the prioritized backlog (closing out the PR, if needed). For more about making updated on issue, see [TODO, wiki about updates]
+
 * **Name**: `2 weeks inactive`
 * **Description**: 
 * **Default**: no
-* **Usage**: 
+* **Usage**: Added automatically to inactive issues. Do not add this manually.
 <p>&nbsp;</p>
 
+
+## `Collaborative Work`
+
+This label is used chiefly to allow a team member to work on multiple issues at once, and subvert the usual one issue per member rule. Issues with this label cannot be worked on alone, but requires either the cooperation or supervision of another developer. Only leads can assign this label to an issue, based on their judgment, and often the lead would appoint a special junior member on such issues. This is usually placed on work that not of the highest priority, but requires an unusually long time to complete, often involving extensive testing and research.
 
 * **Name**: `Collaborative Work`
 * **Description**: Work to be completed during meeting times
 * **Default**: no
-* **Usage**: 
+* **Usage**: Only to be added by a lead to note work that requires multiple developers. This allows a developer to work on a second issue.
 <p>&nbsp;</p>
 
-* **Name**: `Discussion`
-* **Description**: Starting point for gathering further information and/or feedback
-* **Default**: no
-* **Usage**: 
-<p>&nbsp;</p>
-
+## `Fun: Third Issue`
+The `Fun: Third Issue` came out of a need to have an optional third issue after the first and second. Issues with this label are simple, and straightforward, yet gives the team member a chance to flex and learn. This issue was created as part of our internship program, and makes it easier to interns to ease into our team. This label is usually unused when our internship program has not started. Note: this is not part of the `Size` series, but is just a fun, optional label.
 
 * **Name**: `Fun: Third Issue`
 * **Description**: Congrats!  You finished your good first and second issues.  Please only do one of these
 * **Default**: no
-* **Usage**: 
+* **Usage**: To be added on `Size: Small` or `Size: Medium` issues that ease new team members into the team. Usually only used during internship season.
 <p>&nbsp;</p>
+
+## `new-win-submission`
+This label is an automatic label used only on an automatic issue. This issue, the wins-submission-issue, means that a new wins submission was made, and requires review by the product team. The product team who takes up this issue, will go to the wins spreadsheet in our admin drive, and make a decision on whether the new submission should be displayed or not.
 
 * **Name**: `new-win-submission`
 * **Description**: None
 * **Default**: no
-* **Usage**: 
+* **Usage**: Placed automatically, and only on an issue for the product team.
 <p>&nbsp;</p>
+
+## `Ready for Milestone`
 
 * **Name**: `Ready for Milestone`
 * **Description**: 
@@ -498,6 +507,12 @@ These labels are labels whose use is very rare and overlap with other labels. Mo
 
 * **Name**: `Dependencies`
 * **Description**: Pull requests that update a dependency file
+* **Default**: no
+* **Usage**: 
+<p>&nbsp;</p>
+
+* **Name**: `Discussion`
+* **Description**: Starting point for gathering further information and/or feedback
 * **Default**: no
 * **Usage**: 
 <p>&nbsp;</p>
