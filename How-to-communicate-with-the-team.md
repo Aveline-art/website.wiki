@@ -1,1 +1,31 @@
+<!-- Reference links for titles -->
+
 # Introduction
+
+Salutations! This wiki is all about being an effective communicator with the team. As volunteers, we all lead busy lives and cannot always dedicate time on this project. Therefore, a large part of being a part of this team is effectively communicating your needs and wants and respond to the needs and wants of others.
+
+## Table of Contents
+
+# Frequently Asked Questions
+
+## How do I ask for help on my issue?
+
+## I need help on my issue, but I cannot make a meeting. What do I do?
+
+## Do I need to update my issue weekly by Sunday?
+
+It is highly recommended to update your assigned issue by Sunday, because that is when we have a meeting and is most equipped to help with your issue. If your update comes after that day, it will take us until the next cycle to notice your issue, unless it is brought up in another way, such as posted on our slack channel.
+
+## How do I set up a private meeting with a team lead?
+
+The best way to do so is thorough private messaging. In you message be sure to specify:
+
+1. The nature of the meeting.
+2. At least 3 blocks of time that you are open to meeting.
+3. Links that will help the lead infer your intent, like your assigned issue link.
+
+Whatever you do, do not ask, "Can you help me?", because the answer will always be, "I will try". This drags out a back and forth without significant progress in setting an actual meeting. Also, if you do need help, consider whether a Wiki, or a non-lead team member can help. Always try asking our channel as your first resort, and private messaging someone as your last.
+
+## How do I let the team know I will be gone for the next X days?
+
+This is usually indicated on your progress report. For the blockers or ETA section, note the time frame you will be gone. This way the team knows that it is thorough no fault of your own that the issue is being stalled. This prevents us from accidentally assuming you disappeared and removing you from your issue.
