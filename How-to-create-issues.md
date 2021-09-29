@@ -28,3 +28,25 @@ Salutations! This wiki is all about being an effective communicator with the tea
   * [5. How do I set up a private meeting with a team lead?][#q5]
   * [6. How do I let the team know I will be gone for the next X days?][#q6]
   * [7. I want to leave the team. What do I need to do?][#q7]
+
+# Step 1: Find the issue creation button.
+
+# Step 2: Choose the right template.
+
+# Step 3: Give a good overview.
+
+# Step 4: Write good action items.
+
+# Step 5: Give further instructions and resources.
+
+# Step 6: Move the issue into the project board.
+
+# Frequently Asked Questions
+
+## What are dependencies and what are they about?
+
+## Should I make an issue if it is not ready to be worked on
+
+## What does it mean to "release a dependency"?
+
+## 
