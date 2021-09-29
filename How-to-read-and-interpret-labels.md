@@ -12,6 +12,13 @@
   [#dependency]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#dependency
   [#missing]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#missing-series
 [#leads]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-for-team-leads
+  [#2weeks]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#2-weeks-inactive
+  [#collab]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#collaborative-work
+  [#fun]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#fun-third-issue
+  [#newwin]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#new-win-submission
+  [#milestone]: 
+  [#sensitive]:
+  [#vrms]:
 [#unknown]: https://github.com/Aveline-art/website/wiki/How-to-read-and-interpret-labels#labels-of-unknown-use-or-origin
 
 
@@ -45,6 +52,13 @@ Note: If you are editing these labels and find the process painful, feel free to
   * [`Dependency`][#dependency]
   * [`Missing` Series][#missing]
 * [Labels for team leads][#leads]
+  * [`2 weeks inactive`][#2weeks]
+  * [`Collaborative Work`][#collab]
+  * [`Fun: Third Issue`][#fun]
+  * [`new-win-submission`][#newwin]
+  * [`Ready for Milestone`][#milestone]
+  * [`time sensitive`][#sensitive]
+  * [`Transfer to VRMS`][#vrms]
 * [Labels of unknown use or origin][#unknown]
 
 # Labels for new members
