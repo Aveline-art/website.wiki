@@ -29,17 +29,19 @@ Salutations! This wiki is all about being an effective communicator with the tea
   * [6. How do I let the team know I will be gone for the next X days?][#q6]
   * [7. I want to leave the team. What do I need to do?][#q7]
 
-# Step 1: Find the issue creation button.
+# Steps to making your first issue
 
-# Step 2: Choose the right template.
+## Step 1: Find the issue creation button.
 
-# Step 3: Give a good overview.
+## Step 2: Choose the right template.
 
-# Step 4: Write good action items.
+## Step 3: Give a good overview.
 
-# Step 5: Give further instructions and resources.
+## Step 4: Write good action items.
 
-# Step 6: Move the issue into the project board.
+## Step 5: Give further instructions and resources.
+
+## Step 6: Move the issue into the project board.
 
 # Frequently Asked Questions
 
