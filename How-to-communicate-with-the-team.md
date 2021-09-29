@@ -31,7 +31,15 @@ Salutations! This wiki is all about being an effective communicator with the tea
 
 # How to Give Weekly Progress Updates
 
-# 
+A progress update is brief update on the progress of an issue. Its main goal is to give a chance for team members to reflect on the work they have done for the past week, and set personal goals for the following. This practice of goal setting helps nurture long-term planning and understanding ones own capabilities. It also reminds other team members that you are here, and contributing to the team, even when you cannot make meetings. A progress report has 5 parts:
+
+* Progress: "What is the current status of your project? What have you completed and what is left to do?"
+* Blockers: "Difficulties or errors encountered."
+* Availability: "How much time will you have this week to work on this issue?"
+* ETA: "When do you expect this issue to be completed?"
+* Pictures: "Add any pictures of the visual changes made to the site so far."
+
+The ideal time to give a progress report would be on Friday or Saturday, ahead of the Sunday meeting. This gives you a chance to ask for help on Sunday should you realize that you need more information to complete your issue.
 
 # Frequently Asked Questions
 
