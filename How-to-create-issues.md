@@ -8,7 +8,8 @@
   [#s3]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-3-give-a-good-overview
   [#s4]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-4-write-good-action-items
   [#s5]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
-  [#s6]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-move-the-issue-into-the-project-board
+  [#s6]: 
+  [#s7]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-move-the-issue-into-the-project-board
   [#sample]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#sample-issues
 [#faq]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#frequently-asked-questions
   [#q1]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#what-are-dependencies-and-what-are-they-about
@@ -28,7 +29,8 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 3: Give a good overview][#s3]
   * [Step 4: Write good action items][#s4]
   * [Step 5: Give further instructions and resources][#s5]
-  * [Step 6: Move the issue into the project board][#s6]
+  * [Step 6: Add the right labels to the issue][#s6]
+  * [Step 7: Move the issue into the project board][#s7]
   * [Sample Issues][#sample]
 * [Frequently Asked Questions][#faq]
   * [What are dependencies and what are they about?][#q1]
@@ -76,9 +78,17 @@ When writing action items, it is also perfectly fine to just write down whatever
 
 ## Step 5: Give further instructions and resources
 
+The Resources/Instruction section is there to provide information that neither fits the overview, or can be considered as part of the action items checklist. The most common information provided are links that lead to supplementary material. For example, if the issues involved changing the homepage, it would be courteous to link the actual homepage, or the file that should be changed. And just like with the action items, the amount of links provided should reflect the issue's size. As with the aforementioned homepage changes, if the issue is considered medium or large, there is no need to link the homepage as team members should know where to find it. Rather, it might help to link to outside articles or documentation that will illuminate the task. For example, if it involves changing the color palette, an article about color contrast might help the team member with the issue.
+
 [Return to top][#toc]
 
-## Step 6: Move the issue into the project board
+## Step 6: Add the right labels to the issue
+
+[Return to top][#toc]
+
+## Step 7: Move the issue into the project board
+
+[Return to top][#toc]
 
 ## Sample Issues
 
