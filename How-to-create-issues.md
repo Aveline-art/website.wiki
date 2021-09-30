@@ -38,20 +38,38 @@ Salutations! This wiki is all about being an effective communicator with the tea
 
 ## Step 1: Find the issue creation button
 
+[Return to top][#toc]
+
 ## Step 2: Choose the right template
+
+[Return to top][#toc]
 
 ## Step 3: Give a good overview
 
+[Return to top][#toc]
+
 ## Step 4: Write good action items
+
+[Return to top][#toc]
 
 ## Step 5: Give further instructions and resources
 
+[Return to top][#toc]
+
 ## Step 6: Move the issue into the project board
+
+[Return to top][#toc]
 
 # Frequently Asked Questions
 
 ## What are dependencies and what are they about?
 
-## Should I still make an issue even if it is not ready to be worked on
+[Return to top][#toc]
+
+## Should I still make an issue even if it is not ready to be worked on?
+
+[Return to top][#toc]
 
 ## What does it mean to "release a dependency"?
+
+[Return to top][#toc]
