@@ -3,16 +3,16 @@
 [#intro]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#introduction
   [#toc]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#table-of-contents
 [#steps]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#steps-to-making-your-first-issue
-  [#s1]: 
-  [#s2]:
-  [#s3]:
-  [#s4]:
-  [#s5]:
-  [#s6]:
-[#faq]: https://github.com/Aveline-art/website/wiki/How-to-communicate-with-the-team#frequently-asked-questions
-  [#q1]: https://github.com/Aveline-art/website/wiki/How-to-communicate-with-the-team#1-who-do-i-contact-if-i-cannot-make-a-meeting
-  [#q2]: https://github.com/Aveline-art/website/wiki/How-to-communicate-with-the-team#2-i-want-to-chime-in-with-something-over-zoom-but-i-am-being-talked-over-what-can-i-do
-  [#q3]: https://github.com/Aveline-art/website/wiki/How-to-communicate-with-the-team#3-how-do-i-ask-for-help-on-my-issue
+  [#s1]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-1-find-the-issue-creation-button
+  [#s2]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-2-choose-the-right-template
+  [#s3]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-3-give-a-good-overview
+  [#s4]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-4-write-good-action-items
+  [#s5]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
+  [#s6]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-move-the-issue-into-the-project-board
+[#faq]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#frequently-asked-questions
+  [#q1]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#what-are-dependencies-and-what-are-they-about
+  [#q2]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#should-i-still-make-an-issue-even-if-it-is-not-ready-to-be-worked-on
+  [#q3]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#what-does-it-mean-to-release-a-dependency
 
 # Introduction
 
