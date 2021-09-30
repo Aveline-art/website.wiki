@@ -9,6 +9,7 @@
   [#s4]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-4-write-good-action-items
   [#s5]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
   [#s6]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-move-the-issue-into-the-project-board
+  [#sample]: 
 [#faq]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#frequently-asked-questions
   [#q1]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#what-are-dependencies-and-what-are-they-about
   [#q2]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#should-i-still-make-an-issue-even-if-it-is-not-ready-to-be-worked-on
@@ -28,6 +29,7 @@ Hello everyone! This guide is all about issue creation. As a member of the Hack 
   * [Step 4: Write good action items][#s4]
   * [Step 5: Give further instructions and resources][#s5]
   * [Step 6: Move the issue into the project board][#s6]
+  * [Sample Issues][#sample]
 * [Frequently Asked Questions][#faq]
   * [What are dependencies and what are they about?][#q1]
   * [Should I still make an issue even if it is not ready to be worked on?][#q2]
@@ -66,7 +68,7 @@ The Overview is the first part of any issue. It serves as a two sentence summary
 
 Action items can be thought of as a checklist of items to complete for the issue to close. This checklist is occasionally an ordered list, but often times, the checklist is organized in a way that sounds ordered, but can be completed in any order. To create action items, some find it more useful to think of them as steps, and others as an unordered list.
 
-The trend for action items are to write them specific to the size of the issue. Issues of a smaller size tend to have clearer items, such as, "locate the line that says, "font-size: 16px", and change it to, "font-size: 12px". However, as issues grow larger, the item might instead be less clear, such as, "change the font size for all titles to 12px", or "look at the Figma file for the font size, and verify that the font size matches". Other issues, however, would not have clear steps, such as feasibility issues, where the end product is clear, but the ways to do so is a little unclear. In cases like this, we encourage you to try your best, and to look up past issues to see how the were written. You can also consult more senior team members for their assistance and opinions.
+The trend for action items are to write them specific to the size of the issue. Issues of a smaller size tend to have clearer items, such as, "locate the line that says, "font-size: 16px", and change it to, "font-size: 12px". However, as issues grow larger, the item might instead be less clear, such as, "change the font size for all titles to 12px", or "look at the Figma file for the font size, and verify that the font size matches". Other issues, however, would not have clear steps, such as feasibility issues, where the end product is clear, but the ways to do so is a little unclear. In cases like this, we encourage you to try your best, and to look up some of our past issues [TODO add link to past issues section] to see how the were written. You can also consult more senior team members for their assistance and opinions.
 
 When writing action items, it is also perfectly fine to just write down whatever comes to mind, and edit it later. Since all new issues go through an approval process, it does not matter if it is messy, as someone else will review it with you and clean it.
 
@@ -77,6 +79,8 @@ When writing action items, it is also perfectly fine to just write down whatever
 [Return to top][#toc]
 
 ## Step 6: Move the issue into the project board
+
+## Sample Issues
 
 [Return to top][#toc]
 
