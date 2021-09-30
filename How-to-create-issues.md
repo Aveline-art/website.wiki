@@ -16,7 +16,7 @@
 
 # Introduction
 
-Salutations! This wiki is all about being an effective communicator with the team. As volunteers, we all lead busy lives and cannot always dedicate time on this project. Therefore, a large part of being a part of this team is effectively communicating your needs and wants and respond to the needs and wants of others.
+Hello everyone! This guide is all about issue creation. As a member of the Hack For LA team, you need to know how to create issues for other team members. Issue creation is a valuable skill as it trains you how to communicate tasks in an effective manner and keep the team running. A team that cannot relay clear and specific tasks to one another is a team that cannot function, after all! So thank you for reading this guide!
 
 ## Table of Contents
 * [Introduction][#intro]
@@ -36,19 +36,39 @@ Salutations! This wiki is all about being an effective communicator with the tea
 
 # Steps to making your first issue
 
+[TODO, put a curated list of good issues to look at, organized by size]
+
 ## Step 1: Find the issue creation button
+
+To create your first issue, you need to locate the issue creation button! To find it just click on the issues tab, and then look for the new issue button to the right of the screen. Click on that, and you can get started!
+
+[TODO screenshots of button to click]
 
 [Return to top][#toc]
 
 ## Step 2: Choose the right template
 
+At Hack For LA, we have several templates to choose from, but regardless of which one you choose, the steps are mostly similar. Read the description in each of the templates and click on the one that fits your purpose the most. If all else fails, please pick the Blank Issue Template, which can be used to fulfill any of your glorious purpose.
+
+[TODO gif of glorious purpose template]
+
 [Return to top][#toc]
 
 ## Step 3: Give a good overview
 
+The Overview is the first part of any issue. It serves as a two sentence summary of what the issue is about, so that anyone reading it can get a quick sense of what the issue is about. Remember, to keep it at two sentences, because anything too long should be placed further down in the Resources/Instruction sections instead. Below is a good two sentence fill-in-the-blank that you can use if you find yourself thinking too hard about how to summarize the issue.
+
+>```As a [developer/programmer/designer/member of the team/etc], we need to [insert some sort of standard, such as "keep out code clean" or "fix bugs" or "make sure website appears welcoming"]. For this issue, we will [do something to fulfill our standard, such as "edit the code in the data folder or "correct a bug in out components" or "increase the title size on the homepage"].```
+
 [Return to top][#toc]
 
 ## Step 4: Write good action items
+
+Action items can be thought of as a checklist of items to complete for the issue to close. This checklist is occasionally an ordered list, but often times, the checklist is organized in a way that sounds ordered, but can be completed in any order. To create action items, some find it more useful to think of them as steps, and others as an unordered list.
+
+The trend for action items are to write them specific to the size of the issue. Issues of a smaller size tend to have clearer items, such as, "locate the line that says, "font-size: 16px", and change it to, "font-size: 12px". However, as issues grow larger, the item might instead be less clear, such as, "change the font size for all titles to 12px", or "look at the Figma file for the font size, and verify that the font size matches". Other issues, however, would not have clear steps, such as feasibility issues, where the end product is clear, but the ways to do so is a little unclear. In cases like this, we encourage you to try your best, and to look up past issues to see how the were written. You can also consult more senior team members for their assistance and opinions.
+
+When writing action items, it is also perfectly fine to just write down whatever comes to mind, and edit it later. Since all new issues go through an approval process, it does not matter if it is messy, as someone else will review it with you and clean it.
 
 [Return to top][#toc]
 
