@@ -9,7 +9,7 @@
   [#s4]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-4-write-good-action-items
   [#s5]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
   [#s6]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-move-the-issue-into-the-project-board
-  [#sample]: 
+  [#sample]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#sample-issues
 [#faq]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#frequently-asked-questions
   [#q1]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#what-are-dependencies-and-what-are-they-about
   [#q2]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#should-i-still-make-an-issue-even-if-it-is-not-ready-to-be-worked-on
