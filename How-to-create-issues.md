@@ -84,9 +84,23 @@ The Resources/Instruction section is there to provide information that neither f
 
 ## Step 6: Add the right labels to the issue
 
+When making issues, there always need to be at minimum, 3 labels. These labels are:
+
+* 1 from the `size` series [TODO link]
+* 1 from the `role` series [TODO link]
+* 1 from the `Feature` series **or** `P-Feature` series [TODO link]
+
+More information about what each of these labels mean can be found by clicking the links above. Also, note that the minimum is 3 labels, by there are no maximum. Indeed, an issue can have as many labels as GitHub would allow. That does not mean labels should be placed without thought. The purpose of labels is to convey accurate information about the issue while using as little as possible. When adding a fourth label, do think about whether the label applies to this issue. For example, if an issue requires some other issue's completion before this one can begin, then the `dependency label` is needed. Likewise, if an issue involves a heavy amount of work that should be done as a group, then the `collaborative work` label is needed.
+
+If this is your first time making issues, we do not expect you to have encyclopedic knowledge of every label we use, so try your best to use our guide about labels to add the minimum 3. If you are still stumped, then feel free to leave it alone for now, and ask questions. The team is always ready to coach you, and would love to help answer any questions you may have!
+
 [Return to top][#toc]
 
 ## Step 7: Move the issue into the project board
+
+After filling out the issues and adding the labels, the last step is to add the issue to the project board. We do have automation that partially does this already, but it is always good to double check. To check, simply locate... [TODO gif]
+
+If the issue is not already in the Project Board, then...
 
 [Return to top][#toc]
 
