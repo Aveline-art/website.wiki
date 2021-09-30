@@ -8,7 +8,7 @@
   [#s3]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-3-give-a-good-overview
   [#s4]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-4-write-good-action-items
   [#s5]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-5-give-further-instructions-and-resources
-  [#s6]: 
+  [#s6]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-add-the-right-labels-to-the-issue
   [#s7]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#step-6-move-the-issue-into-the-project-board
   [#sample]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#sample-issues
 [#faq]: https://github.com/Aveline-art/website/wiki/How-to-create-issues#frequently-asked-questions
