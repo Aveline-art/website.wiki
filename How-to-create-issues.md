@@ -112,12 +112,18 @@ If the issue is not already in the Project Board, then...
 
 ## What are dependencies and what are they about?
 
+A dependency is a condition that must be fulfilled before work on an issue can begin. A dependency can take many forms, but it is often an issue. When adding dependencies to an issue, be sure to add a section called Dependency, and add the dependency as a checkbox. Issues with a dependency goes into the [ice box][TODO icebox link], until such a time when the issues are ready to be worked on. If the dependency is an issue, it is also customary to go to that issue and put "release the dependency" as an action item. For example, if #1911 is dependent upon the completion of #1823, then #1911 will have a Dependency section. On #1823, the last action item should be, "release dependency on #1911". This makes sure that there is ample follow up so issues do not become lost.
+
 [Return to top][#toc]
 
 ## Should I still make an issue even if it is not ready to be worked on?
 
+Yes! An issue that is not ready to be worked is referred to as, "having a dependency". To learn more about dependencies, take a look at this [question][#q1].
+
 [Return to top][#toc]
 
 ## What does it mean to "release a dependency"?
+
+To release a dependency means to move an issue with a dependency back into the new issue approval from the [ice box][TODO icebox link]. The `dependency` label should also be removed from the issue.
 
 [Return to top][#toc]
